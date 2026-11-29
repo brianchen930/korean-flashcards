@@ -1,0 +1,278 @@
+{
+  "deck": {
+    "id": "daily",
+    "name": "綜藝・日常高頻詞"
+  },
+  "words": [
+    {
+      "id": "daily-20261129-001",
+      "korean": "진짜",
+      "pronunciation": "[진짜]",
+      "meaning": "真的",
+      "pos": "副詞",
+      "example": "이거 진짜 재밌다!",
+      "exampleZh": "這個真的好好玩！"
+    },
+    {
+      "id": "daily-20261129-002",
+      "korean": "대박",
+      "pronunciation": "[대박]",
+      "meaning": "太讚了、太扯了",
+      "pos": "感嘆詞",
+      "example": "대박! 무대 완전 멋있어.",
+      "exampleZh": "太讚了！舞台超帥。"
+    },
+    {
+      "id": "daily-20261129-003",
+      "korean": "헐",
+      "pronunciation": "[헐]",
+      "meaning": "天啊、傻眼",
+      "pos": "感嘆詞",
+      "example": "헐, 벌써 끝났어?",
+      "exampleZh": "天啊，已經結束了？"
+    },
+    {
+      "id": "daily-20261129-004",
+      "korean": "완전",
+      "pronunciation": "[완전]",
+      "meaning": "完全、超級",
+      "pos": "副詞",
+      "example": "오늘 완전 피곤해.",
+      "exampleZh": "今天超累。"
+    },
+    {
+      "id": "daily-20261129-005",
+      "korean": "그러니까",
+      "pronunciation": "[그러니까]",
+      "meaning": "就是說啊、所以",
+      "pos": "副詞",
+      "example": "그러니까! 나도 그렇게 생각했어.",
+      "exampleZh": "就是說啊！我也是這麼想。"
+    },
+    {
+      "id": "daily-20261129-006",
+      "korean": "같이",
+      "pronunciation": "[가치]",
+      "meaning": "一起",
+      "pos": "副詞",
+      "example": "우리 같이 콘서트 가자!",
+      "exampleZh": "我們一起去演唱會吧！"
+    },
+    {
+      "id": "daily-20261129-007",
+      "korean": "좋아요",
+      "pronunciation": "[조아요]",
+      "meaning": "好、喜歡",
+      "pos": "形容詞",
+      "example": "이 노래 정말 좋아요.",
+      "exampleZh": "這首歌真的很好聽。"
+    },
+    {
+      "id": "daily-20261129-008",
+      "korean": "맛있다",
+      "pronunciation": "[마싣따]",
+      "meaning": "好吃",
+      "pos": "形容詞",
+      "example": "떡볶이 너무 맛있다!",
+      "exampleZh": "辣炒年糕太好吃了！"
+    },
+    {
+      "id": "daily-20261129-009",
+      "korean": "웃기다",
+      "pronunciation": "[욷끼다]",
+      "meaning": "好笑",
+      "pos": "形容詞",
+      "example": "아, 너무 웃겨!",
+      "exampleZh": "啊，太好笑了！"
+    },
+    {
+      "id": "daily-20261129-010",
+      "korean": "귀엽다",
+      "pronunciation": "[귀엽따]",
+      "meaning": "可愛",
+      "pos": "形容詞",
+      "example": "막내가 너무 귀여워.",
+      "exampleZh": "忙內好可愛。"
+    },
+    {
+      "id": "daily-20261129-011",
+      "korean": "미쳤다",
+      "pronunciation": "[미첟따]",
+      "meaning": "瘋了（稱讚時：太猛了）",
+      "pos": "動詞",
+      "example": "이번 무대 미쳤다!",
+      "exampleZh": "這次舞台太猛了！"
+    },
+    {
+      "id": "daily-20261129-012",
+      "korean": "어떡해",
+      "pronunciation": "[어떠캐]",
+      "meaning": "怎麼辦",
+      "pos": "慣用語",
+      "example": "어떡해, 티켓팅 실패했어.",
+      "exampleZh": "怎麼辦，搶票失敗了。"
+    },
+    {
+      "id": "daily-20261129-013",
+      "korean": "괜찮아",
+      "pronunciation": "[괜차나]",
+      "meaning": "沒關係、還好",
+      "pos": "形容詞",
+      "example": "괜찮아, 다음에 또 하면 돼.",
+      "exampleZh": "沒關係，下次再試就好。"
+    },
+    {
+      "id": "daily-20261129-014",
+      "korean": "잠깐만",
+      "pronunciation": "[잠깐만]",
+      "meaning": "等一下",
+      "pos": "副詞",
+      "example": "잠깐만, 뭐라고?",
+      "exampleZh": "等一下，你說什麼？"
+    },
+    {
+      "id": "daily-20261129-015",
+      "korean": "맞아",
+      "pronunciation": "[마자]",
+      "meaning": "對、沒錯",
+      "pos": "動詞",
+      "example": "맞아, 그거야!",
+      "exampleZh": "對，就是那個！"
+    },
+    {
+      "id": "daily-20261129-016",
+      "korean": "아니야",
+      "pronunciation": "[아니야]",
+      "meaning": "不是、不對",
+      "pos": "形容詞",
+      "example": "아니야, 내가 할게.",
+      "exampleZh": "不是啦，我來做。"
+    },
+    {
+      "id": "daily-20261129-017",
+      "korean": "왜",
+      "pronunciation": "[왜]",
+      "meaning": "為什麼",
+      "pos": "副詞",
+      "example": "왜 웃어?",
+      "exampleZh": "你笑什麼？"
+    },
+    {
+      "id": "daily-20261129-018",
+      "korean": "갑자기",
+      "pronunciation": "[갑짜기]",
+      "meaning": "突然",
+      "pos": "副詞",
+      "example": "갑자기 비가 와요.",
+      "exampleZh": "突然下雨了。"
+    },
+    {
+      "id": "daily-20261129-019",
+      "korean": "처음",
+      "pronunciation": "[처음]",
+      "meaning": "第一次、一開始",
+      "pos": "名詞",
+      "example": "콘서트는 처음이에요.",
+      "exampleZh": "這是我第一次去演唱會。"
+    },
+    {
+      "id": "daily-20261129-020",
+      "korean": "다시",
+      "pronunciation": "[다시]",
+      "meaning": "再一次",
+      "pos": "副詞",
+      "example": "다시 한번 해 주세요!",
+      "exampleZh": "請再來一次！"
+    },
+    {
+      "id": "daily-20261129-021",
+      "korean": "너무",
+      "pronunciation": "[너무]",
+      "meaning": "太、非常",
+      "pos": "副詞",
+      "example": "오늘 날씨 너무 좋다.",
+      "exampleZh": "今天天氣好好。"
+    },
+    {
+      "id": "daily-20261129-022",
+      "korean": "떨리다",
+      "pronunciation": "[떨리다]",
+      "meaning": "緊張、發抖",
+      "pos": "動詞",
+      "example": "처음이라서 많이 떨려요.",
+      "exampleZh": "因為是第一次，所以很緊張。"
+    },
+    {
+      "id": "daily-20261129-023",
+      "korean": "많이",
+      "pronunciation": "[마니]",
+      "meaning": "很多",
+      "pos": "副詞",
+      "example": "많이 드세요!",
+      "exampleZh": "多吃一點！"
+    },
+    {
+      "id": "daily-20261129-024",
+      "korean": "있다",
+      "pronunciation": "[읻따]",
+      "meaning": "有、在",
+      "pos": "形容詞",
+      "example": "질문 있어요!",
+      "exampleZh": "我有問題！"
+    },
+    {
+      "id": "daily-20261129-025",
+      "korean": "없다",
+      "pronunciation": "[업따]",
+      "meaning": "沒有、不在",
+      "pos": "形容詞",
+      "example": "시간이 없어요.",
+      "exampleZh": "沒有時間了。"
+    },
+    {
+      "id": "daily-20261129-026",
+      "korean": "배고프다",
+      "pronunciation": "[배고프다]",
+      "meaning": "肚子餓",
+      "pos": "形容詞",
+      "example": "배고파, 뭐 먹을까?",
+      "exampleZh": "好餓，要吃什麼？"
+    },
+    {
+      "id": "daily-20261129-027",
+      "korean": "보고 싶다",
+      "pronunciation": "[보고 십따]",
+      "meaning": "好想念、想見",
+      "pos": "慣用語",
+      "example": "언니들 보고 싶다.",
+      "exampleZh": "好想姊姊們。"
+    },
+    {
+      "id": "daily-20261129-028",
+      "korean": "감사합니다",
+      "pronunciation": "[감사함니다]",
+      "meaning": "謝謝",
+      "pos": "慣用語",
+      "example": "응원해 주셔서 감사합니다.",
+      "exampleZh": "謝謝大家的支持。"
+    },
+    {
+      "id": "daily-20261129-029",
+      "korean": "축하해요",
+      "pronunciation": "[추카해요]",
+      "meaning": "恭喜",
+      "pos": "慣用語",
+      "example": "1위 축하해요!",
+      "exampleZh": "恭喜拿下一位！"
+    },
+    {
+      "id": "daily-20261129-030",
+      "korean": "얼마예요",
+      "pronunciation": "[얼마예요]",
+      "meaning": "多少錢",
+      "pos": "慣用語",
+      "example": "이거 얼마예요?",
+      "exampleZh": "這個多少錢？"
+    }
+  ]
+}
